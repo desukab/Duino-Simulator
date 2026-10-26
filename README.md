@@ -158,3 +158,41 @@ project and a fresh Gradle distribution), so the APK here was built
 with the manual route: aapt2 + kotlinc (Compose compiler plugin) + d8
 + zipalign + apksigner, debug keystore only. Never published, uploaded,
 or release-signed.
+
+## Icon + logo (original, no AI slop)
+
+- Launcher icon: original flat vector mark — a stylised Uno-style board
+  with pins, a white chip, and one red LED dot, in the app palette
+  (dark `#0B0F14` + red `#E5484D` + white). No text inside the icon,
+  no gradients, no glossy art, no Arduino infinity logo, no website
+  assets copied. Adaptive icon (`mipmap-anydpi-v26`, foreground vector
+  + dark background) plus legacy PNGs at mdpi–xxxhdpi; designed and
+  checked at 48dp for home-screen readability.
+- In-app logo: the same board mark drawn in code on the Home header
+  next to the "Duino Simulator" wordmark, plus the source wordmark SVG
+  in `branding/duino-simulator-logo.svg`.
+
+## Repo + push decisions (Bharath, 2026-10-26)
+
+- Repo: **Duino-Simulator** under desukab. Full source push is APPROVED
+  after the build completes — no further approval wait for that push.
+- Repo stays PRIVATE. Do not make it public.
+
+## Detailing + quality (best-app bar)
+
+- Every one of the 16 lessons has FULL detail: OVERVIEW (what it is,
+  why it matters), PINOUT (every pin used, what it connects to, and
+  why that pin), EXAMPLE (the full sketch plus key lines explained in
+  plain language), SPECIFICATIONS (real numbers — voltages, ranges,
+  thresholds, steps, delays), plus Why it works, Common mistakes with
+  what happens if you make them, a Try-this challenge, and a
+  1-question check. A student can learn the concept from the app
+  alone, without Googling elsewhere. Detail stays readable on a phone:
+  clear headings, short paragraphs, lists — not a wall of tiny text.
+- Glitches fixed, not shipped: only the controls that actually do
+  something for the current lesson/component are shown; switching
+  lessons resets lesson state (no stale inputs/serial/quiz); the TRY
+  IT code display follows editable values until the student types;
+  the piano has a Stop sound button; the playground servo is driven
+  by the user's servo.write() code/slider, while the lesson servo
+  keeps its sweep.

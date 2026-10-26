@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Original flat mark: Uno-style board + chip + pins, dark + red only.
+         No text, no gradients, no Arduino infinity, no website assets. -->
+    <path android:fillColor="#121826"
+        android:pathData="M16,30 h76 v48 h-76 z" />
+    <path android:fillColor="#00000000" android:strokeColor="#E5484D" android:strokeWidth="2"
+        android:pathData="M16,30 h76 v48 h-76 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,40 h6 v5 h-6 z M10,51 h6 v5 h-6 z M10,62 h6 v5 h-6 z M92,40 h6 v5 h-6 z M92,51 h6 v5 h-6 z M92,62 h6 v5 h-6 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M38,42 h32 v24 h-32 z" />
+    <path android:fillColor="#E5484D" android:pathData="M84,36 m-5,0 a5,5 0,1 1,10 0 a5,5 0,1 1,-10 0" />
+</vector>
